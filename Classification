@@ -1,0 +1,16 @@
+# ML Assignment 8 - Classification
+
+## Overview
+This project uses machine learning to classify tumors as malignant or benign.
+
+## Models Used
+- Logistic Regression
+- Random Forest
+- KNN
+
+## How to Run
+1. Open notebook in Google Colab
+2. Run all cells
+
+## Results
+Random Forest achieved the best performance.
